@@ -1,0 +1,4 @@
+# signature and data files are not source code (GitHub showed the repo as Standard ML)
+*.sig linguist-detectable=false
+*.dat linguist-detectable=false
+feed/** linguist-vendored
